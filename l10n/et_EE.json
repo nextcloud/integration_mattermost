@@ -50,7 +50,6 @@
     "Enable navigation link (link to Mattermost with a top menu item)" : "Lisa menüülink (Mattermosti link ülamenüüs)",
     "Enable searching for messages" : "Luba sõnumite otsimist",
     "Warning, everything you type in the search bar will be sent to Mattermost." : "Hoiatus, kõik otsinguribale sisestatud andmed saadetakse Mattermosti serverisse.",
-    "Webhook secret" : "Webhooki saladus",
     "password" : "salasõna",
     "Message to send with the files" : "Failidele lisatav sõnum",
     "View only" : "Ainult vaatamine",
