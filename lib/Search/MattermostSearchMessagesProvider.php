@@ -137,9 +137,9 @@ class MattermostSearchMessagesProvider implements IProvider, IExternalProvider {
 	 */
 	protected function getSubline(array $entry): string {
 		if ($entry['channel_type'] === 'D') {
-			return $this->l10n->t('%s in @%s at %s', [$entry['user_name'], $entry['direct_message_user_name'], $this->getFormattedDate($entry['create_at'])]);
+			return $this->l10n->t('%1$s in @%2$s at %3$s', [$entry['user_name'], $entry['direct_message_user_name'], $this->getFormattedDate($entry['create_at'])]);
 		}
-		return $this->l10n->t('%s in #%s at %s', [$entry['user_name'], $entry['channel_name'], $this->getFormattedDate($entry['create_at'])]);
+		return $this->l10n->t('%1$s in #%2$s at %3$s', [$entry['user_name'], $entry['channel_name'], $this->getFormattedDate($entry['create_at'])]);
 	}
 
 	protected function getFormattedDate(int $timestamp): string {
