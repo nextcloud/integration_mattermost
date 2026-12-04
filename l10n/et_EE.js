@@ -22,7 +22,7 @@ OC.L10N.register(
     "If you want to allow your Nextcloud users to use OAuth to authenticate to a Mattermost instance of your choice, create an application in your Mattermost settings and set the ID and secret here." : "Et selle Nextcloudi serveri kasutajad võiks Mattermosti rakenduse autentimiseks kasutada OAuthi, loo oma Mattermosti haldusseadistustes rakendus ja sisesta palun siin tunnus ja kliendisaladus.",
     "Make sure you set the \"Redirect URI\" to" : "Palun kontrolli, et oled tagasisuunamisaadressiks märkinud",
     "Put the \"Application ID\" and \"Application secret\" below. Your Nextcloud users will then see a \"Connect to Mattermost\" button in their personal settings if they select the Mattermost instance defined here." : "Sisesta alljärgnevalt klienditunnus ja kliendisaladus. Seejärel näevad selle Nextcloudi serveri kasutajad oma isiklikes seadistustes antud Mattermosti serveriga ühendamiseks nuppu „Ühenda Mattermostiga“.",
-    "OAuth app instance address" : "OAuthi rakenduse serveria aadress",
+    "OAuth app instance address" : "OAuthi rakenduse serveri aadress",
     "Instance address" : "Serveri aadress",
     "Application ID" : "Rakenduse tunnus",
     "ID of your Mattermost application" : "Sinu Mattermosti rakenduse tunnus",
