@@ -25,6 +25,7 @@ OC.L10N.register(
     "Set expiration date" : "Defineix una data de tancament",
     "Comment" : "Comentari",
     "Cancel" : "Cancel·la",
+    "Do you want to connect to {mmUrl}?" : "Voleu connectar-vos a {mmUrl}?",
     "Connect" : "Connecta",
     "Upload files" : "Carrega fitxers"
 },
