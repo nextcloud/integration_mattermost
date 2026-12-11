@@ -114,9 +114,9 @@ class MessageReferenceProvider extends ADiscoverableReferenceProvider implements
 						$reference = new Reference($referenceText);
 						$reference->setTitle($postInfo['message']);
 						if ($channelInfo['type'] === 'D') {
-							$description = $this->l10n->t('%s in @%s at %s', [$userInfo['username'], $userInfo['username'], $this->getFormattedDate($postInfo['create_at'])]);
+							$description = $this->l10n->t('%1$s in @%2$s at %3$s', [$userInfo['username'], $userInfo['username'], $this->getFormattedDate($postInfo['create_at'])]);
 						} else {
-							$description = $this->l10n->t('%s in #%s at %s', [$userInfo['username'], $channelInfo['name'], $this->getFormattedDate($postInfo['create_at'])]);
+							$description = $this->l10n->t('%1$s in #%2$s at %3$s', [$userInfo['username'], $channelInfo['name'], $this->getFormattedDate($postInfo['create_at'])]);
 						}
 						$reference->setDescription($description);
 						$thumbnailUrl = $this->urlGenerator->getAbsoluteURL(
