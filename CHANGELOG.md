@@ -6,6 +6,21 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+
+## 3.3.0 - 2026-12-11
+
+## Added
+- NC 36 support
+- audit logging @janepie [#175](https://github.com/nextcloud/integration_mattermost/pull/175)
+
+### Fixed
+- replace removed Vue 2 this.$set with direct assignment @damluji-pgt [#163](https://github.com/nextcloud/integration_mattermost/pull/163)
+- Use positional placeholders in strings with multiple %s @rakekniven [#175](https://github.com/nextcloud/integration_mattermost/pull/175)
+
+### Changed
+- removed some unused code @janepie [#175](https://github.com/nextcloud/integration_mattermost/pull/175)
+- updated dependencies
+
 ## 3.2.0 – 2026-07-24
 
 ### Added
