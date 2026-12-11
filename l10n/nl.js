@@ -25,6 +25,7 @@ OC.L10N.register(
     "Set expiration date" : "Instellen vervaldatum",
     "Comment" : "Notitie",
     "Cancel" : "Annuleren",
+    "Do you want to connect to {mmUrl}?" : "Wil je verbinding maken met {mmUrl}?",
     "Connect" : "Verbinden",
     "Go to settings" : "Ga naar instellingen",
     "Upload files" : "Bestanden uploaden",
