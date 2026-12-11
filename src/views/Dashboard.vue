@@ -52,6 +52,7 @@ import NcButton from '@nextcloud/vue/components/NcButton'
 import NcDashboardWidget from '@nextcloud/vue/components/NcDashboardWidget'
 
 import { oauthConnect, oauthConnectConfirmDialog } from '../utils.js'
+import '@nextcloud/dialogs/style.css'
 
 export default {
 	name: 'Dashboard',

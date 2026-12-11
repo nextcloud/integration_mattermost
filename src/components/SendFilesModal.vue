@@ -245,6 +245,8 @@ import { humanFileSize, SEND_TYPE } from '../utils.js'
 import MattermostIcon from './icons/MattermostIcon.vue'
 import RadioElementSet from './RadioElementSet.vue'
 
+import '@nextcloud/dialogs/style.css'
+
 const STATES = {
 	IN_PROGRESS: 1,
 	FINISHED: 2,
