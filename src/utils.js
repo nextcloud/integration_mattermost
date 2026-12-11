@@ -5,6 +5,8 @@ import FileOutlineIcon from 'vue-material-design-icons/FileOutline.vue'
 import OpenInNewIcon from 'vue-material-design-icons/OpenInNew.vue'
 import LinkVariantIcon from 'vue-material-design-icons/LinkVariant.vue'
 
+import '@nextcloud/dialogs/style.css'
+
 let mytimer = 0
 export function delay(callback, ms) {
 	return function() {

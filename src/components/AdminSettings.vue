@@ -86,6 +86,7 @@ import { showSuccess, showError } from '@nextcloud/dialogs'
 import { confirmPassword } from '@nextcloud/password-confirmation'
 
 import { delay } from '../utils.js'
+import '@nextcloud/dialogs/style.css'
 
 export default {
 	name: 'AdminSettings',

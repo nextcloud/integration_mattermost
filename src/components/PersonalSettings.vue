@@ -135,6 +135,7 @@ import { showSuccess, showError } from '@nextcloud/dialogs'
 import { confirmPassword } from '@nextcloud/password-confirmation'
 
 import { delay, oauthConnect } from '../utils.js'
+import '@nextcloud/dialogs/style.css'
 
 export default {
 	name: 'PersonalSettings',

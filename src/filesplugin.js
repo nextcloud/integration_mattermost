@@ -25,6 +25,8 @@ import {
 import { subscribe } from '@nextcloud/event-bus'
 import MattermostIcon from '../img/app-dark.svg'
 
+import '@nextcloud/dialogs/style.css'
+
 import { createApp } from 'vue'
 
 const DEBUG = false
