@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "Viga OAuthi tunnusloa laadimisel.",
     "Error during OAuth exchanges" : "Viga OAuth andmevahetusel",
     "Mattermost messages" : "Mattermosti sõnumid",
-    "%s in @%s at %s" : "%s vestluses @%s,  %s",
-    "%s in #%s at %s" : "%s jututoas @%s,  %s",
     "Bad credentials" : "Vale kasutajanimi, salasõna või tunnusluba",
     "Bad HTTP method" : "Vigane HTTP-meetod",
     "OAuth access token refused" : "OAuthi tunnusluba pole õige.",

@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "Klaida gaunant „OAuth“ prieigos žymenį. ",
     "Error during OAuth exchanges" : "Klaida „OAuth“ apsikeitimo metu",
     "Mattermost messages" : "„Mattermost“ pranešimai",
-    "%s in @%s at %s" : "%s - @%s - %s",
-    "%s in #%s at %s" : "%s - #%s - %s",
     "Bad credentials" : "Blogi prisijungimo duomenys",
     "Bad HTTP method" : "Blogas HTTP metodas",
     "OAuth access token refused" : "„OAuth“ prieigos žymuo atmestas",

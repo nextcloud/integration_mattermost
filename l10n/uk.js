@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "Помилка отримання токену доступу OAuth.",
     "Error during OAuth exchanges" : "Помилка під час обміну OAuth",
     "Mattermost messages" : "Найважливіші повідомлення",
-    "%s in @%s at %s" : "%s в @%s на %s",
-    "%s in #%s at %s" : "%s в #%s в %s",
     "Bad credentials" : "Погані облікові дані",
     "Bad HTTP method" : "Поганий метод HTTP",
     "OAuth access token refused" : "Токен доступу OAuth відхилено",

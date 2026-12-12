@@ -4,8 +4,6 @@
     "Error getting OAuth access token. " : "Feil ved henting av OAuth-tilgangstoken. ",
     "Error during OAuth exchanges" : "Feil ved utveksling av OAuth",
     "Mattermost messages" : "Mattermost-meldinger",
-    "%s in @%s at %s" : "%s i @%s den %s",
-    "%s in #%s at %s" : "%s i #%s den %s",
     "Bad credentials" : "Påloggingsdetaljene er feil",
     "Bad HTTP method" : "HTTP-metode er feil",
     "OAuth access token refused" : "OAuth access token ble avslått",

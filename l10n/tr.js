@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "OAuth erişim kodu alınırken sorun çıktı.",
     "Error during OAuth exchanges" : "OAuth alışverişinde sorun çıktı",
     "Mattermost messages" : "Mattermost iletileri",
-    "%s in @%s at %s" : "%s, @%s içinde %s zamanında",
-    "%s in #%s at %s" : "%s, #%s içinde %s zamanında",
     "Bad credentials" : "Kimlik doğrulama bilgileri hatalı",
     "Bad HTTP method" : "HTTP yöntemi hatalı",
     "OAuth access token refused" : "OAuth erişim kodu reddedildi",

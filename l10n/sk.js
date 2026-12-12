@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "Chyba pri získavaní prístupového tokenu OAuth. ",
     "Error during OAuth exchanges" : "Chyba počas výmeny OAuth",
     "Mattermost messages" : "Správy Mattermost",
-    "%s in @%s at %s" : "%s v @%s o %s",
-    "%s in #%s at %s" : "%s v #%s o %s",
     "Bad credentials" : "Nesprávne prihlasovacie údaje",
     "Bad HTTP method" : "Zlá metóda HTTP",
     "OAuth access token refused" : "Prístupový token OAuth bol zamietnutý",

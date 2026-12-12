@@ -4,8 +4,6 @@
     "Error getting OAuth access token. " : "خطأ في الحصول على أمارة token الوصول إلى OAuth.",
     "Error during OAuth exchanges" : "خطأ أثناء تبادل OAuth.",
     "Mattermost messages" : "رسائل Mattermost ",
-    "%s in @%s at %s" : "%sفي @%s في %s",
-    "%s in #%s at %s" : "%s في # %s في %s",
     "Bad credentials" : "معلومات تسجيل الدخول غير صحيحة",
     "Bad HTTP method" : "دالة HTTP  غير صحيحة",
     "OAuth access token refused" : "أمارة token مرفوضة",

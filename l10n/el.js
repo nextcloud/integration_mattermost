@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "Σφάλμα κατά τη λήψη token πρόσβασης OAuth. ",
     "Error during OAuth exchanges" : "Σφάλμα κατά την ανταλλαγή OAuth",
     "Mattermost messages" : "Μηνύματα Mattermost",
-    "%s in @%s at %s" : "%s στο @%s στις %s",
-    "%s in #%s at %s" : "%s στο #%s στις %s",
     "Bad credentials" : "Εσφαλμένα διαπιστευτήρια",
     "Bad HTTP method" : "Κακή μέθοδος HTTP",
     "OAuth access token refused" : "Το διακριτικό πρόσβασης OAuth απορρίφθηκε",

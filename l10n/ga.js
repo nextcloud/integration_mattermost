@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "Earráid agus comhartha rochtana OAuth á fháil.",
     "Error during OAuth exchanges" : "Earráid le linn malartuithe OAuth",
     "Mattermost messages" : "Teachtaireachtaí is tábhachtaí",
-    "%s in @%s at %s" : "%s in @%s ag %s",
-    "%s in #%s at %s" : "%s in #%s ag %s",
     "Bad credentials" : "Dintiúir dona",
     "Bad HTTP method" : "Droch-mhodh HTTP",
     "OAuth access token refused" : "Diúltaíodh comhartha rochtana OAuth",

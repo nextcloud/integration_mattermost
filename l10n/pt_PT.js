@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "Erro ao obter o token de acesso OAuth.",
     "Error during OAuth exchanges" : "Erro durante trocas com o OAuth",
     "Mattermost messages" : "Mensagens do Mattermost",
-    "%s in @%s at %s" : "%s em @%s em %s",
-    "%s in #%s at %s" : "%s em #%s em %s",
     "Bad credentials" : "Credenciais inválidas",
     "Bad HTTP method" : "Método HTTP incorreto",
     "OAuth access token refused" : "Token de acesso OAuth recusado",

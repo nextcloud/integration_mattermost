@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "Грешка при добијању OAuth приступног жетона.",
     "Error during OAuth exchanges" : "Грешко приликом OAuth размена",
     "Mattermost messages" : "Mattermost поруке",
-    "%s in @%s at %s" : "%s у @%s на %s",
-    "%s in #%s at %s" : "%s у #%s на %s",
     "Bad credentials" : "Лоши креденцијали",
     "Bad HTTP method" : "Лоша HTTP метода",
     "OAuth access token refused" : "Одбијен је OAuth приступни жетон",

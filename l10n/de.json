@@ -4,8 +4,6 @@
     "Error getting OAuth access token. " : "Fehler beim Abrufen des OAuth-Zugriffstokens.",
     "Error during OAuth exchanges" : "Fehler beim OAuth-Austausch",
     "Mattermost messages" : "Mattermost Nachrichten",
-    "%s in @%s at %s" : "%s in @%s um %s",
-    "%s in #%s at %s" : "%s in #%s um %s",
     "Bad credentials" : "Falsche Anmeldeinformationen",
     "Bad HTTP method" : "Ungültige HTTP-Methode",
     "OAuth access token refused" : "OAuth-Zugriffstoken abgelehnt",

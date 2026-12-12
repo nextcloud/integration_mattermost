@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "OAuth زىيارەت بەلگىسىگە ئېرىشىشتە خاتالىق. ",
     "Error during OAuth exchanges" : "OAuth ئالماشتۇرۇش جەريانىدا خاتالىق",
     "Mattermost messages" : "ئەڭ مۇھىم ئۇچۇرلار",
-    "%s in @%s at %s" : "%s دىكى %s دىكى %s",
-    "%s in #%s at %s" : "%s دىكى %s دىكى %s",
     "Bad credentials" : "ناچار كىنىشكا",
     "Bad HTTP method" : "ناچار HTTP ئۇسۇلى",
     "OAuth access token refused" : "OAuth زىيارەت بەلگىسى رەت قىلىندى",

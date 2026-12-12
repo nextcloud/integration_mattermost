@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "Hitilafu katika kupata tokeni ya ufikiaji ya OAuth.",
     "Error during OAuth exchanges" : "Hitilafu wakati wa kubadilishana OAuth",
     "Mattermost messages" : "Ujumbe wa Mattermost",
-    "%s in @%s at %s" : "%s katika @%s kwa %s",
-    "%s in #%s at %s" : "%s katika #%s kwa %s",
     "Bad credentials" : "Sifa mbaya",
     "Bad HTTP method" : "Njia mbaya ya HTTP ",
     "OAuth access token refused" : "Ufikiaji wa token za OAuth umekataliwa",

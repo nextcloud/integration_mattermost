@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "ເກີດຂໍ້ຜິດພາດໃນການຮັບ OAuth access token. ",
     "Error during OAuth exchanges" : "ເກີດຂໍ້ຜິດພາດໃນລະຫວ່າງການແລກປ່ຽນ OAuth",
     "Mattermost messages" : "ຂໍ້ຄວາມ Mattermost",
-    "%s in @%s at %s" : "%s ໃນ @%s ເວລາ %s",
-    "%s in #%s at %s" : "%s ໃນ #%s ເວລາ %s",
     "Bad credentials" : "ຂໍ້ມູນຢືນຢັນຕົວຕົນບໍ່ຖືກຕ້ອງ",
     "Bad HTTP method" : "HTTP method ບໍ່ຖືກຕ້ອງ",
     "OAuth access token refused" : "OAuth access token ຖືກປະຕິເສດ",

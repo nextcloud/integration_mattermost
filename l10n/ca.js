@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "S'ha produït un error en obtenir testimoni d'accés OAuth.",
     "Error during OAuth exchanges" : "S'ha produït un error durant els intercanvis d'OAuth",
     "Mattermost messages" : "Missatges de Mattermost",
-    "%s in @%s at %s" : "%s a @%s el %s",
-    "%s in #%s at %s" : "%s a #%s el %s",
     "Bad credentials" : "Credencials dolentes",
     "Bad HTTP method" : "Mètode HTTP incorrecte",
     "OAuth access token refused" : "S'ha rebutjat el testimoni d'accés d'OAuth",

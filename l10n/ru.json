@@ -4,8 +4,6 @@
     "Error getting OAuth access token. " : "Ошибка получения токена доступа OAuth. ",
     "Error during OAuth exchanges" : "Ошибка во время обмена OAuth",
     "Mattermost messages" : "Сообщения Mattermost",
-    "%s in @%s at %s" : "%s в @%s в %s",
-    "%s in #%s at %s" : "%s в #%s в %s",
     "Bad credentials" : "Неверные учётные данные",
     "Bad HTTP method" : "Неверный метод HTTP",
     "OAuth access token refused" : "Токен доступа OAuth отклонён",

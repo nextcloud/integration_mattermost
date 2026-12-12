@@ -6,8 +6,6 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "خطا در دریافت توکن دسترسی OAuth",
     "Error during OAuth exchanges" : "خطا در تبادلات OAuth",
     "Mattermost messages" : "پیام‌های Mattermost",
-    "%s in @%s at %s" : "%s در @%s در %s",
-    "%s in #%s at %s" : "%s در #%s در %s",
     "Bad credentials" : "اطلاعات ورود نامعتبر",
     "Bad HTTP method" : "متد HTTP نامعتبر",
     "OAuth access token refused" : "توکن دسترسی OAuth رد شد",
