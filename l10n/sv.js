@@ -6,6 +6,8 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "Det gick inte att hämta OAuth-åtkomsttoken.",
     "Error during OAuth exchanges" : "Fel vid OAuth-utbytet",
     "Mattermost messages" : "Mattermost-meddelanden",
+    "%1$s in @%2$s at %3$s" : "%1$s i @%2$s kl. %3$s",
+    "%1$s in #%2$s at %3$s" : "%1$s i #%2$s kl. %3$s",
     "Bad credentials" : "Ogiltiga inloggningsuppgifter",
     "Bad HTTP method" : "Felaktig HTTP-metod",
     "OAuth access token refused" : "OAuth-åtkomsttoken avvisades",

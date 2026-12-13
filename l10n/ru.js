@@ -6,6 +6,8 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "Ошибка получения токена доступа OAuth. ",
     "Error during OAuth exchanges" : "Ошибка во время обмена OAuth",
     "Mattermost messages" : "Сообщения Mattermost",
+    "%1$s in @%2$s at %3$s" : "%1$s в @%2$s, %3$s",
+    "%1$s in #%2$s at %3$s" : "%1$s в #%2$s, %3$s",
     "Bad credentials" : "Неверные учётные данные",
     "Bad HTTP method" : "Неверный метод HTTP",
     "OAuth access token refused" : "Токен доступа OAuth отклонён",

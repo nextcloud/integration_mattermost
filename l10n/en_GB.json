@@ -4,6 +4,8 @@
     "Error getting OAuth access token. " : "Error getting OAuth access token. ",
     "Error during OAuth exchanges" : "Error during OAuth exchanges",
     "Mattermost messages" : "Mattermost messages",
+    "%1$s in @%2$s at %3$s" : "%1$s in @%2$s at %3$s",
+    "%1$s in #%2$s at %3$s" : "%1$s in #%2$s at %3$s",
     "Bad credentials" : "Bad credentials",
     "Bad HTTP method" : "Bad HTTP method",
     "OAuth access token refused" : "OAuth access token refused",

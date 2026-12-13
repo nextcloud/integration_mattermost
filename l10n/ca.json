@@ -4,6 +4,8 @@
     "Error getting OAuth access token. " : "S'ha produït un error en obtenir testimoni d'accés OAuth.",
     "Error during OAuth exchanges" : "S'ha produït un error durant els intercanvis d'OAuth",
     "Mattermost messages" : "Missatges de Mattermost",
+    "%1$s in @%2$s at %3$s" : "%1$s a @%2$s el %3$s",
+    "%1$s in #%2$s at %3$s" : "%1$s a #%2$s el %3$s",
     "Bad credentials" : "Credencials dolentes",
     "Bad HTTP method" : "Mètode HTTP incorrecte",
     "OAuth access token refused" : "S'ha rebutjat el testimoni d'accés d'OAuth",
