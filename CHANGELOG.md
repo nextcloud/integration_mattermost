@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## 3.2.0 - 2026-12-15
+
+### Added
+- NC36 support [#62](https://github.com/nextcloud/integration_slack/pull/62) @janepie
+- audit logging [#61](https://github.com/nextcloud/integration_slack/pull/61) @AndyScherzinger
+
+### Changed
+- updated dependencies [#62](https://github.com/nextcloud/integration_slack/pull/62) @janepie
+
+
 ## 3.1.2 - 2026-08-19
 
 ### Changed
