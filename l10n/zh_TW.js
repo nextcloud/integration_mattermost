@@ -6,6 +6,8 @@ OC.L10N.register(
     "Error getting OAuth access token. " : "取得 OAuth 存取權杖時發生錯誤。",
     "Error during OAuth exchanges" : "OAuth 交換時發生錯誤",
     "Mattermost messages" : "Mattermost 訊息",
+    "%1$s in @%2$s at %3$s" : "%1$s 在 @%2$s 於 %3$s",
+    "%1$s in #%2$s at %3$s" : "%1$s 在 #%2$s 於 %3$s",
     "Bad credentials" : "錯誤的憑證",
     "Bad HTTP method" : "錯誤的 HTTP 方法",
     "OAuth access token refused" : "OAuth 存取權杖被拒絕",
