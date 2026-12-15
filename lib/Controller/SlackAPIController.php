@@ -16,6 +16,8 @@ namespace OCA\Slack\Controller;
 
 use Exception;
 use OC\User\NoUserException;
+use OCA\Slack\AuditLog\AuditLogger;
+use OCA\Slack\AuditLog\Operation;
 use OCA\Slack\Service\SlackAPIService;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http;
@@ -36,6 +38,7 @@ class SlackAPIController extends Controller {
 		IRequest $request,
 		private IURLGenerator $urlGenerator,
 		private SlackAPIService $slackAPIService,
+		private AuditLogger $auditLogger,
 		private ?string $userId,
 	) {
 		parent::__construct($appName, $request);
@@ -110,6 +113,8 @@ class SlackAPIController extends Controller {
 		if (isset($result['error'])) {
 			return new DataResponse($result['error'], Http::STATUS_BAD_REQUEST);
 		} else {
+			$this->auditLogger->log(Operation::FileSent, 'File %s was sent to Slack channel %s',
+				['fileId' => $fileId, 'channelId' => $channelId]);
 			return new DataResponse($result);
 		}
 	}

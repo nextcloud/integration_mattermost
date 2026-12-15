@@ -29,6 +29,17 @@ This is also the place where you can enable token rotation, in which case your a
 token would be regularly changed with a refresh token. This integration supports
 both modes of operation and refreshing of the token takes place automatically.
 
+## Audit log
+
+With the `admin_audit` app enabled, the following actions are written to the audit log. Tokens and secrets are never logged.
+
+| Operation | Logged when |
+| --- | --- |
+| `integration_slack.account.connected` | A user connected their Slack account. |
+| `integration_slack.account.disconnected` | A user disconnected their Slack account. |
+| `integration_slack.admin_config.updated` | An admin changed the Slack client ID or client secret. Only the names of the changed settings are logged. |
+| `integration_slack.file.sent` | A user sent a file to a Slack channel. |
+
 ## 🖼️ Screenshots
 
 ![Files plugin](img/screenshot1.png)

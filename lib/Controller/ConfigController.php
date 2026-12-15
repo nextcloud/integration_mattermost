@@ -17,6 +17,8 @@ namespace OCA\Slack\Controller;
 use DateTime;
 use Exception;
 use OCA\Slack\AppInfo\Application;
+use OCA\Slack\AuditLog\AuditLogger;
+use OCA\Slack\AuditLog\Operation;
 use OCA\Slack\Service\SlackAPIService;
 use OCP\AppFramework\Controller;
 use OCP\AppFramework\Http\Attribute\NoAdminRequired;
@@ -49,6 +51,7 @@ class ConfigController extends Controller {
 		private SlackAPIService $slackAPIService,
 		private ICrypto $crypto,
 		private LoggerInterface $logger,
+		private AuditLogger $auditLogger,
 		private ?string $userId,
 	) {
 		parent::__construct($appName, $request);
@@ -117,6 +120,8 @@ class ConfigController extends Controller {
 				$this->config->deleteUserValue($this->userId, Application::APP_ID, 'token');
 				$result['user_id'] = '';
 				$result['user_displayname'] = '';
+				$this->auditLogger->log(Operation::AccountDisconnected, 'Slack account of user %s was disconnected',
+					['userId' => $this->userId]);
 			}
 
 			// if the token is set, cleanup refresh token and expiration date
@@ -150,6 +155,7 @@ class ConfigController extends Controller {
 	 */
 	#[PasswordConfirmationRequired]
 	public function setSensitiveAdminConfig(array $values): DataResponse {
+		$changedKeys = [];
 		foreach ($values as $key => $value) {
 			if (!in_array($key, self::SENSITIVE_ADMIN_KEYS, true)) {
 				continue;
@@ -166,6 +172,11 @@ class ConfigController extends Controller {
 			}
 
 			$this->appConfig->setAppValueString($key, $value, lazy: true);
+			$changedKeys[] = $key;
+		}
+		if ($changedKeys !== []) {
+			$this->auditLogger->log(Operation::AdminConfigUpdated, 'Slack integration admin settings %s were changed',
+				['changedKeys' => implode(', ', $changedKeys)]);
 		}
 		return new DataResponse([]);
 	}
@@ -242,6 +253,10 @@ class ConfigController extends Controller {
 				$this->config->setUserValue($this->userId, Application::APP_ID, 'refresh_token', $encryptedRefreshToken);
 
 				$userInfo = $this->storeUserInfo($result['authed_user']['id']);
+				$this->auditLogger->log(Operation::AccountConnected, 'User %s connected Slack account %s', [
+					'userId' => $this->userId,
+					'slackUserId' => $result['authed_user']['id']
+				]);
 				$usePopup = $this->appConfig->getAppValueString('use_popup', '0', lazy: true) === '1';
 
 				if ($usePopup) {
