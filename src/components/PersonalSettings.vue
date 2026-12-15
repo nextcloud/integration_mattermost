@@ -58,6 +58,7 @@ import NcNoteCard from '@nextcloud/vue/components/NcNoteCard'
 
 import axios from '@nextcloud/axios'
 import { showError, showSuccess } from '@nextcloud/dialogs'
+import '@nextcloud/dialogs/style.css'
 import { loadState } from '@nextcloud/initial-state'
 import { generateUrl } from '@nextcloud/router'
 import { oauthConnect } from '../utils.js'

@@ -255,6 +255,7 @@ import UploadBoxOutline from 'vue-material-design-icons/UploadBoxOutline.vue'
 
 import axios from '@nextcloud/axios'
 import { showError } from '@nextcloud/dialogs'
+import '@nextcloud/dialogs/style.css'
 import { FileType } from '@nextcloud/files'
 import { generateUrl } from '@nextcloud/router'
 import { shallowRef } from 'vue'
