@@ -9,29 +9,15 @@ declare(strict_types=1);
 
 namespace OCA\Slack\AuditLog;
 
-use OCP\Log\Audit\CriticalActionPerformedEvent;
-
 /**
- * Admin audit log operations of the app.
+ * Operations the app writes to the admin audit log, in the form `app.entity.action`
+ *
+ * The values are matched by log consumers (filters, alert rules, SIEM imports),
+ * so changing one is a breaking change for them. Case names may be renamed.
  */
 enum Operation: string {
 	case AccountConnected = 'integration_slack.account.connected';
 	case AccountDisconnected = 'integration_slack.account.disconnected';
 	case AdminConfigUpdated = 'integration_slack.admin_config.updated';
 	case FileSent = 'integration_slack.file.sent';
-
-	/**
-	 * Builds the audit event; the operation is attached on servers whose event supports it (Nextcloud 36+).
-	 * Null parameters are logged as empty strings, as admin_audit drops entries with null parameters.
-	 *
-	 * @param array<string, string|int|null> $parameters named scalar parameters
-	 */
-	public function event(string $message, array $parameters = []): CriticalActionPerformedEvent {
-		$parameters = array_map(static fn (string|int|null $value): string|int => $value ?? '', $parameters);
-		$arguments = [$message, $parameters, false];
-		if (method_exists(CriticalActionPerformedEvent::class, 'getOperation')) {
-			$arguments[] = $this->value;
-		}
-		return new CriticalActionPerformedEvent(...$arguments);
-	}
 }

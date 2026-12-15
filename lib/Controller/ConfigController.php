@@ -17,6 +17,7 @@ namespace OCA\Slack\Controller;
 use DateTime;
 use Exception;
 use OCA\Slack\AppInfo\Application;
+use OCA\Slack\AuditLog\AuditLogger;
 use OCA\Slack\AuditLog\Operation;
 use OCA\Slack\Service\SlackAPIService;
 use OCP\AppFramework\Controller;
@@ -27,7 +28,6 @@ use OCP\AppFramework\Http\RedirectResponse;
 use OCP\AppFramework\Http\TemplateResponse;
 use OCP\AppFramework\Services\IAppConfig;
 use OCP\AppFramework\Services\IInitialState;
-use OCP\EventDispatcher\IEventDispatcher;
 use OCP\IConfig;
 use OCP\IL10N;
 use OCP\IRequest;
@@ -51,7 +51,7 @@ class ConfigController extends Controller {
 		private SlackAPIService $slackAPIService,
 		private ICrypto $crypto,
 		private LoggerInterface $logger,
-		private IEventDispatcher $eventDispatcher,
+		private AuditLogger $auditLogger,
 		private ?string $userId,
 	) {
 		parent::__construct($appName, $request);
@@ -120,7 +120,8 @@ class ConfigController extends Controller {
 				$this->config->deleteUserValue($this->userId, Application::APP_ID, 'token');
 				$result['user_id'] = '';
 				$result['user_displayname'] = '';
-				$this->eventDispatcher->dispatchTyped(Operation::AccountDisconnected->event('Slack account of user %s was disconnected', ['userId' => $this->userId]));
+				$this->auditLogger->log(Operation::AccountDisconnected, 'Slack account of user %s was disconnected',
+					['userId' => $this->userId]);
 			}
 
 			// if the token is set, cleanup refresh token and expiration date
@@ -174,7 +175,8 @@ class ConfigController extends Controller {
 			$changedKeys[] = $key;
 		}
 		if ($changedKeys !== []) {
-			$this->eventDispatcher->dispatchTyped(Operation::AdminConfigUpdated->event('Slack integration admin settings %s were changed', ['changedKeys' => implode(', ', $changedKeys)]));
+			$this->auditLogger->log(Operation::AdminConfigUpdated, 'Slack integration admin settings %s were changed',
+				['changedKeys' => implode(', ', $changedKeys)]);
 		}
 		return new DataResponse([]);
 	}
@@ -251,7 +253,10 @@ class ConfigController extends Controller {
 				$this->config->setUserValue($this->userId, Application::APP_ID, 'refresh_token', $encryptedRefreshToken);
 
 				$userInfo = $this->storeUserInfo($result['authed_user']['id']);
-				$this->eventDispatcher->dispatchTyped(Operation::AccountConnected->event('User %s connected Slack account %s', ['userId' => $this->userId, 'slackUserId' => $result['authed_user']['id']]));
+				$this->auditLogger->log(Operation::AccountConnected, 'User %s connected Slack account %s', [
+					'userId' => $this->userId,
+					'slackUserId' => $result['authed_user']['id']
+				]);
 				$usePopup = $this->appConfig->getAppValueString('use_popup', '0', lazy: true) === '1';
 
 				if ($usePopup) {
