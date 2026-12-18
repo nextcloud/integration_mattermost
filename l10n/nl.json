@@ -1,6 +1,6 @@
 { "translations": {
     "Mattermost" : "Mattermost",
-    "The instance URL does not match the one currently configured for OAuth authentication" : "De URL van de instantie komt niet overeen met de URL die nu is ingesteld voor OAuth-authenticatie",
+    "The instance URL does not match the one currently configured for OAuth authentication" : "De URL van de instantie komt niet overeen met de URL die nu is geconfigureerd voor OAuth-authenticatie",
     "Error getting OAuth access token. " : "Fout bij ophalen van OAuth-toegangstoken. ",
     "Error during OAuth exchanges" : "Fout tijdens OAuth-uitwisselingen",
     "Mattermost messages" : "Mattermost-berichten",
