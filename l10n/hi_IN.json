@@ -1,0 +1,9 @@
+{ "translations": {
+    "Login" : "लॉगिन",
+    "Password" : "पासवर्ड",
+    "Edit" : "संपादित करें",
+    "Files" : "फ़ाइलें",
+    "Type" : "प्रकार",
+    "Cancel" : "Cancel"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}

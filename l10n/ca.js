@@ -62,7 +62,7 @@ OC.L10N.register(
     "Channel" : "Canal",
     "Choose a channel" : "Trieu un canal",
     "Type" : "Tipus",
-    "Set expiration date" : "Defineix una data de tancament",
+    "Set expiration date" : "Defineix una data de caducitat",
     "Expires on" : "Caduca el",
     "Set link password" : "Estableix una contrasenya per a l'enllaç",
     "Comment" : "Comentari",
