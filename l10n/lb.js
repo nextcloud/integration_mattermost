@@ -10,6 +10,7 @@ OC.L10N.register(
     "Set expiration date" : "Verfallsdatum setzen",
     "Comment" : "Kommentar",
     "Cancel" : "Ofbriechen",
-    "Connect" : "Verbannen"
+    "Connect" : "Verbannen",
+    "Upload files" : "Fichieren eroplueden"
 },
 "nplurals=2; plural=(n != 1);");

@@ -17,6 +17,7 @@ OC.L10N.register(
     "Failed to send links to Mattermost" : "Nun se puen unviar los avisos a Mattermost",
     "Failed to send internal links to Mattermost" : "Nun se puen unviar los enllaces internos a Mattermost",
     "Failed to send files to Mattermost" : "Nun se puen unviar los ficheros a Mattermost",
-    "Connect" : "Coneutar"
+    "Connect" : "Coneutar",
+    "Upload files" : "Xubir ficheros"
 },
 "nplurals=2; plural=(n != 1);");
