@@ -9,6 +9,7 @@ OC.L10N.register(
     "Set expiration date" : "Assignar data de expiration",
     "Comment" : "Commentario",
     "Cancel" : "Cancellar",
-    "Connect" : "Connecter se"
+    "Connect" : "Connecter se",
+    "Upload files" : "Incarga files"
 },
 "nplurals=2; plural=(n != 1);");
