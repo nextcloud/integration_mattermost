@@ -54,7 +54,7 @@ OC.L10N.register(
     "Warning, everything you type in the search bar will be sent to Mattermost." : "Atenció: tot el que escriviu a la barra de cerca s'enviarà a Mattermost.",
     "password" : "contrasenya",
     "Message to send with the files" : "Missatge per enviar amb els fitxers",
-    "View only" : "Només visualitació",
+    "View only" : "Només visualització",
     "Edit" : "Edita",
     "Failed to load Mattermost channels" : "No s'han pogut carregar els canals de Mattermost",
     "Send files or links to Mattermost" : "Envia fitxers o enllaços a Mattermost",

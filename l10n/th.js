@@ -1,6 +1,7 @@
 OC.L10N.register(
     "integration_mattermost",
     {
+    "Personal access token" : "โทเค็นการเข้าถึงส่วนบุคคล (Personal access token)",
     "Login" : "เข้าสู่ระบบ",
     "Password" : "รหัสผ่าน",
     "Connected as {user}" : "เชื่อมต่อเป็น {user} แล้ว",
@@ -8,6 +9,7 @@ OC.L10N.register(
     "View only" : "ดูเท่านั้น",
     "Edit" : "แก้ไข",
     "Files" : "ไฟล์",
+    "Channel" : "แชนเนล",
     "Type" : "ประเภท",
     "Set expiration date" : "กำหนดวันหมดอายุ",
     "Comment" : "ความคิดเห็น",
