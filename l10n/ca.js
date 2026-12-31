@@ -95,7 +95,7 @@ OC.L10N.register(
     "Connect" : "Connecta",
     "Do you want to go to your \"Connected accounts\" personal settings?" : "Voleu anar als paràmetres personals «Comptes connectats»?",
     "Go to settings" : "Ves als paràmetres",
-    "Upload files" : "Carrega fitxers",
+    "Upload files" : "Puja fitxers",
     "Public links" : "Enllaços públics",
     "Internal links (Only works for users with access to the files)" : "Enllaços interns (només funcionen per als usuaris amb accés als fitxers)"
 },
