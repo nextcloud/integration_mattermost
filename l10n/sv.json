@@ -14,7 +14,7 @@
     "Connected accounts" : "Anslutna konton",
     "Mattermost integration" : "Mattermost-integration",
     "Integration of Mattermost" : "Integrering med Mattermost",
-    "Mattermost integration provides a dashboard widget displaying your most important notifications\nand a unified search provider for messages. It also lets you send files to Mattermost from Nextcloud Files." : "Mattermost-integreringen tillhandahåller en widget på översikten som visar dina viktigaste aviseringar och en gemensam sökfunktion för meddelanden. Du kan också skicka filer till Mattermost från Nextcloud Filer.",
+    "Mattermost integration provides a dashboard widget displaying your most important notifications\nand a unified search provider for messages. It also lets you send files to Mattermost from Nextcloud Files." : "Mattermost-integreringen tillhandahåller en widget på instrumentpanelen som visar dina viktigaste aviseringar\noch en gemensam sökfunktion för meddelanden. Du kan även skicka filer till Mattermost från Nextcloud Filer.",
     "Mattermost admin options saved" : "Administratörsinställningarna för Mattermost har sparats",
     "Failed to save Mattermost admin options" : "Det gick inte att spara administratörsinställningarna för Mattermost",
     "If you want to allow your Nextcloud users to use OAuth to authenticate to a Mattermost instance of your choice, create an application in your Mattermost settings and set the ID and secret here." : "Om du vill tillåta att dina Nextcloud-användare autentiserar sig med OAuth mot en valfri Mattermost-instans skapar du en app i Mattermost-inställningarna och anger dess ID och hemlighet här.",
